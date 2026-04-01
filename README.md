@@ -1,0 +1,1 @@
+# elecusdev-sorgu
